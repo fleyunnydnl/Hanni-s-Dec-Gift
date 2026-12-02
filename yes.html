@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Christmas Surprise</title>
+
+    <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <style>
+
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            background-color: #ffffff;
+
+            background-image:
+                linear-gradient(to right, #dedede 1px, transparent 1px),
+                linear-gradient(to bottom, #dedede 1px, transparent 1px);
+
+            background-size: 17px 17px;
+
+            font-family: 'Fredoka', sans-serif;
+            min-height: 100vh;
+            margin: 0;
+
+            display: flex;
+            justify-content: center;
+            align-items: center;
+
+            padding: 20px;
+        }
+
+        /* MAIN CONTAINER */
+        .container {
+            background-color: #73030c;
+
+            width: 90%;
+            max-width: 510px;
+            min-height: 520px;
+
+            border: 5px solid #e8b9b9;
+            border-radius: 35px;
+
+            box-shadow: 0 12px 30px rgba(128, 0, 0, 0.18);
+
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+
+            padding: 40px 30px;
+            gap: 22px;
+
+            text-align: center;
+        }
+
+        /* DECORATIONS */
+        .decoration {
+            color: #ffced2;
+            font-size: 23px;
+            letter-spacing: 8px;
+        }
+
+        /* HEADING */
+        h3 {
+            color: #fff5f5;
+            font-size: 25px;
+            font-weight: 600;
+            line-height: 1.4;
+
+            margin: 0;
+            letter-spacing: 1px;
+        }
+
+        .subtitle {
+            color: #ffdada;
+            font-size: 17px;
+            line-height: 1.5;
+            margin: -10px 0 0;
+        }
+
+        /* ENVELOPE IMAGE */
+        .container img {
+            width: 240px;
+            max-width: 85%;
+            height: auto;
+            object-fit: contain;
+
+            transition: transform 0.3s ease;
+        }
+
+        .container img:hover {
+            transform: scale(1.05) rotate(-3deg);
+        }
+
+        /* OPEN BUTTON */
+        .buttons {
+            margin-top: 5px;
+        }
+
+        .buttons a {
+            background-color: #fff3f3;
+            color: #990b16;
+
+            font-size: 17px;
+            font-weight: 600;
+
+            text-decoration: none;
+
+            padding: 13px 35px;
+            border-radius: 50px;
+            border: 2px solid #fff3f3;
+
+            transition: all 0.3s ease;
+            display: inline-block;
+        }
+
+        .buttons a:hover {
+            background-color: #ffc5cc;
+            border-color: #ffc5cc;
+
+            transform: translateY(-4px) scale(1.05);
+            box-shadow: 0 6px 12px rgba(0,0,0,0.15);
+        }
+
+        /* MOBILE RESPONSIVE */
+        @media (max-width: 450px) {
+
+            .container {
+                min-height: 470px;
+                padding: 30px 18px;
+            }
+
+            h3 {
+                font-size: 24px;
+            }
+
+            .container img {
+                width: 190px;
+            }
+
+            .buttons a {
+                padding: 11px 30px;
+                font-size: 16px;
+            }
+        }
+
+    </style>
+</head>
+
+<body>
+
+    <div class="container">
+
+        <h3>
+            YAYYYY ♡<br>
+            I KNEW YOU'D SAY YES!
+        </h3>
+
+        <p class="subtitle">
+            Heheh! I have a little something for you... 
+            <br>
+            A special surprise is waiting inside!
+        </p>
+
+        <img src="Image/envelope.png" alt="A special Christmas envelope">
+
+        <p class="subtitle">
+            Go check it out now ♡
+        </p>
+
+        <div class="buttons">
+            <a href="letter.html">OPEN MY LETTER ♡</a>
+        </div>
+
+        <div class="decoration">✧ ♡ ✧</div>
+
+    </div>
+
+</body>
+</html>

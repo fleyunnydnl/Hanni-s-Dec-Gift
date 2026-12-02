@@ -1,0 +1,249 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Christmas Surprise</title>
+
+    <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <style>
+
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            background-color: #ffffff;
+
+            background-image:
+                linear-gradient(to right, #dedede 1px, transparent 1px),
+                linear-gradient(to bottom, #dedede 1px, transparent 1px);
+
+            background-size: 17px 17px;
+
+            font-family: 'Fredoka', sans-serif;
+            min-height: 100vh;
+            margin: 0;
+
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+
+            padding: 40px 20px;
+            gap: 35px;
+        }
+
+        /* MAIN LETTER CONTAINER */
+
+        .container {
+            background-color: #73030c;
+
+            width: 90%;
+            max-width: 510px;
+            min-height: 520px;
+
+            border: 5px solid #e8b9b9;
+            border-radius: 35px;
+
+            box-shadow: 0 12px 30px rgba(128, 0, 0, 0.18);
+
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+
+            padding: 40px 30px;
+            gap: 22px;
+
+            text-align: center;
+        }
+
+        /* DECORATIONS */
+
+        .decoration {
+            color: #ffced2;
+            font-size: 23px;
+            letter-spacing: 8px;
+        }
+
+        /* ENVELOPE IMAGE */
+
+        .container img {
+            width: 500px;
+            max-width: 100%;
+            height: auto;
+            object-fit: contain;
+
+            transition: transform 0.3s ease;
+        }
+
+        .container img:hover {
+            transform: scale(1.05) rotate(-3deg);
+        }
+
+        /* GIFT SELECTION */
+
+        .giftbox {
+            width: 90%;
+            max-width: 750px;
+            margin: 0 auto;
+            text-align: center;
+        }
+
+        .giftbox h3 {
+            color: #73030c;
+            font-size: 28px;
+            font-weight: 600;
+            margin-bottom: 35px;
+        }
+
+        .row {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            gap: 35px;
+            width: 100%;
+        }
+
+        .col {
+            width: 33.33%;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 20px;
+        }
+
+        /* BIGGER GIFT IMAGES */
+
+        .col img {
+            width: 100%;
+            max-width: 180px;
+            height: auto;
+            object-fit: contain;
+
+            transition: transform 0.3s ease;
+        }
+
+        .col img:hover {
+            transform: translateY(-10px) rotate(-5deg) scale(1.08);
+        }
+
+        /* PICK BUTTONS */
+
+        .col a {
+            background-color: #73030c;
+            color: #fff3f3;
+            text-decoration: none;
+
+            font-size: 17px;
+            font-weight: 600;
+
+            padding: 12px 25px;
+            border-radius: 50px;
+            border: 2px solid #e8b9b9;
+
+            transition: all 0.3s ease;
+            white-space: nowrap;
+        }
+
+        .col a:hover {
+            background-color: #ffc5cc;
+            color: #73030c;
+            transform: translateY(-3px);
+        }
+
+        /* MOBILE RESPONSIVE */
+
+        @media (max-width: 450px) {
+
+            body {
+                padding: 25px 12px;
+                gap: 30px;
+            }
+
+            .container {
+                width: 95%;
+                min-height: 420px;
+                padding: 30px 18px;
+            }
+
+            .container img {
+                width: 250px;
+            }
+
+            .giftbox {
+                width: 100%;
+            }
+
+            .giftbox h3 {
+                font-size: 23px;
+                margin-bottom: 25px;
+            }
+
+            .row {
+                gap: 10px;
+            }
+
+            .col {
+                width: 33.33%;
+                gap: 15px;
+            }
+
+            .col img {
+                max-width: 110px;
+            }
+
+            .col a {
+                font-size: 13px;
+                padding: 9px 13px;
+            }
+        }
+
+    </style>
+</head>
+
+<body>
+
+    <!-- LETTER CONTAINER -->
+
+    <div class="container">
+
+        <img src="Image/letter.png" alt="A special Christmas envelope">
+
+        <div class="decoration">✧ ♡ ✧</div>
+
+    </div>
+
+    <!-- GIFT SELECTION -->
+
+    <div class="giftbox">
+
+        <h3>Choose One</h3>
+        
+
+        <div class="row">
+
+            <div class="col">
+                <img src="Image/gift.png" alt="Gift 1">
+                <a href="gift1.html">Select</a>
+            </div>
+
+            <div class="col">
+                <img src="Image/gift.png" alt="Gift 2">
+                <a href="gift2.html">Select</a>
+            </div>
+
+            <div class="col">
+                <img src="Image/gift.png" alt="Gift 3">
+                <a href="gift3.html">Select</a>
+            </div>
+
+        </div>
+
+    </div>
+
+</body>
+</html>

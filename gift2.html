@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Christmas Surprise - Gift 1</title>
+
+    <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            background-color: #ffffff;
+            background-image:
+                linear-gradient(to right, #dedede 1px, transparent 1px),
+                linear-gradient(to bottom, #dedede 1px, transparent 1px);
+
+            background-size: 17px 17px;
+            font-family: 'Fredoka', sans-serif;
+            min-height: 100vh;
+            margin: 0;
+
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 30px 15px;
+        }
+
+        .container {
+            background-color: #73030c;
+            width: 90%;
+            max-width: 510px;
+            min-height: 550px;
+
+            border: 5px solid #e8b9b9;
+            border-radius: 35px;
+
+            box-shadow: 0 12px 30px rgba(128, 0, 0, 0.18);
+
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+
+            padding: 35px 25px;
+            gap: 20px;
+            text-align: center;
+        }
+
+        h2 {
+            color: #ffffff;
+            font-size: 22px;
+            font-weight: 600;
+            margin: 0;
+        }
+
+        .decoration {
+            color: #ffced2;
+            font-size: 23px;
+            letter-spacing: 8px;
+        }
+
+        .gift-image {
+            width: 350px;
+            max-width: 100%;
+            height: auto;
+            object-fit: contain;
+            transition: transform 0.3s ease;
+        }
+
+        .gift-image:hover {
+            transform: scale(1.05) rotate(-3deg);
+        }
+
+        p {
+            color: #fff3f3;
+            font-size: 19px;
+            margin: 0;
+        }
+
+        .back-button {
+            background-color: #ffced2;
+            color: #73030c;
+            text-decoration: none;
+            font-size: 17px;
+            font-weight: 600;
+
+            padding: 12px 28px;
+            border-radius: 50px;
+            border: 2px solid #e8b9b9;
+
+            transition: all 0.3s ease;
+        }
+
+        .back-button:hover {
+            background-color: #fff3f3;
+            transform: translateY(-3px);
+        }
+
+        @media (max-width: 450px) {
+            .container {
+                width: 95%;
+                min-height: 450px;
+                padding: 30px 18px;
+            }
+
+            h2 {
+                font-size: 25px;
+            }
+
+            .gift-image {
+                width: 250px;
+            }
+
+            p {
+                font-size: 16px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="container">
+
+        <h2>CONGRATS, YOU'VE UNLOCKED A SWEATER!</h2>
+
+        <img src="Image/sweater2.png" alt="Christmas sweater" class="gift-image">
+
+        <p>Hope I'm the first person to get you a sweater <br>on Dec 3rd hmphh ♡</p>
+
+        <div class="decoration">✧  ✧</div>
+
+    </div>
+
+</body>
+</html>
